@@ -42,6 +42,62 @@
 
         // Hosted on GitHub Pages (Zinzana-Store)
     </script>
+    <style id="zinzana-blue-theme">
+        /* Zinzana-Store Custom Royal/Ocean Blue Theme & Contact Strip */
+        html, body, main.mainContainer, #initial-screen, #exploit-main-screen, #site-footer {
+            background-color: #071936 !important;
+            background-image: radial-gradient(circle at 50% 18%, rgba(29, 112, 224, 0.35) 0%, rgba(10, 37, 82, 0.85) 55%, rgba(4, 15, 34, 0.98) 100%) !important;
+        }
+        #brand-banner h1 {
+            color: #60a5fa !important;
+            text-shadow: 0 4px 24px rgba(37, 99, 235, 0.55) !important;
+        }
+        #choosejb-initial, #exploit-status-panel, #payloadsSection, #default-tab-content, #about-popup, #settings-popup, #theme-popup, #choose-fanThreshold {
+            background-color: rgba(11, 35, 75, 0.82) !important;
+            border: 1px solid rgba(96, 165, 250, 0.25) !important;
+        }
+        .zinzana-contact-bar {
+            width: 100%;
+            max-width: 780px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 14px;
+            padding: 10px 18px;
+            border-radius: 14px;
+            background: rgba(15, 48, 104, 0.72);
+            border: 1px solid rgba(125, 211, 252, 0.35);
+            box-shadow: 0 8px 24px rgba(2, 12, 32, 0.45);
+            backdrop-filter: blur(6px);
+            z-index: 25;
+            direction: ltr;
+        }
+        .zinzana-contact-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #e0f2fe;
+            letter-spacing: 0.4px;
+        }
+        .zinzana-contact-badge {
+            font-size: 0.78rem;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: rgba(59, 130, 246, 0.32);
+            border: 1px solid rgba(147, 197, 253, 0.45);
+            color: #bae6fd;
+        }
+        .zinzana-wa-badge {
+            background: rgba(16, 185, 129, 0.28);
+            border-color: rgba(110, 231, 183, 0.45);
+            color: #a7f3d0;
+        }
+
+    </style>
 </head>
 
 <body class="bg-gray-900 text-white">
@@ -115,6 +171,19 @@
                         <input type="radio" name="hen" value="nexHEN" onchange="saveJbFlavor(this.name, this.value)" class="accent-blue-500 w-5 h-5 ml-3 focus:ring-2 focus:ring-blue-400">
                         <span class="text-lg font-semibold text-white/90 select-none">nexHEN<br>Experimental</span>
                     </label>
+                </div>
+            </div>
+
+
+            <!-- Phone & WhatsApp Contact Strip (Right: Phone, Left: WhatsApp) -->
+            <div id="zinzana-contact-bar" class="zinzana-contact-bar" aria-label="Contact Numbers">
+                <div class="zinzana-contact-item" id="whatsapp-number-box">
+                    <span class="zinzana-contact-badge zinzana-wa-badge">WhatsApp</span>
+                    <span>01112687574</span>
+                </div>
+                <div class="zinzana-contact-item" id="phone-number-box">
+                    <span>01222496022</span>
+                    <span class="zinzana-contact-badge">Phone</span>
                 </div>
             </div>
 
