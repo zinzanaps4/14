@@ -43,61 +43,62 @@
         // Hosted on GitHub Pages (Zinzana-Store)
     </script>
     <style id="zinzana-blue-theme">
-        /* Zinzana-Store Custom Royal/Ocean Blue Theme & Contact Strip */
-        html, body, main.mainContainer, #initial-screen, #exploit-main-screen, #site-footer {
-            background-color: #071936 !important;
-            background-image: radial-gradient(circle at 50% 18%, rgba(29, 112, 224, 0.35) 0%, rgba(10, 37, 82, 0.85) 55%, rgba(4, 15, 34, 0.98) 100%) !important;
-        }
-        #brand-banner h1 {
-            color: #60a5fa !important;
-            text-shadow: 0 4px 24px rgba(37, 99, 235, 0.55) !important;
-        }
-        #choosejb-initial, #exploit-status-panel, #payloadsSection, #default-tab-content, #about-popup, #settings-popup, #theme-popup, #choose-fanThreshold {
-            background-color: rgba(11, 35, 75, 0.82) !important;
-            border: 1px solid rgba(96, 165, 250, 0.25) !important;
-        }
-        .zinzana-contact-bar {
-            width: 100%;
-            max-width: 780px;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            margin-top: 14px;
-            padding: 10px 18px;
-            border-radius: 14px;
-            background: rgba(15, 48, 104, 0.72);
-            border: 1px solid rgba(125, 211, 252, 0.35);
-            box-shadow: 0 8px 24px rgba(2, 12, 32, 0.45);
-            backdrop-filter: blur(6px);
-            z-index: 25;
-            direction: ltr;
-        }
-        .zinzana-contact-item {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 0.98rem;
-            font-weight: 700;
-            color: #e0f2fe;
-            letter-spacing: 0.4px;
-        }
-        .zinzana-contact-badge {
-            font-size: 0.78rem;
-            padding: 2px 8px;
-            border-radius: 999px;
-            background: rgba(59, 130, 246, 0.32);
-            border: 1px solid rgba(147, 197, 253, 0.45);
-            color: #bae6fd;
-        }
-        .zinzana-wa-badge {
-            background: rgba(16, 185, 129, 0.28);
-            border-color: rgba(110, 231, 183, 0.45);
-            color: #a7f3d0;
-        }
-
-    </style>
+html, body, main, main.mainContainer, section#initial-screen, section#exploit-main-screen, footer#site-footer {
+    background-color: #0b295e !important;
+    background-image: linear-gradient(180deg, #0d3273 0%, #09204a 55%, #061533 100%) !important;
+}
+#brand-banner h1 {
+    color: #5ea8ff !important;
+    text-shadow: 0 3px 16px rgba(30, 120, 255, 0.45) !important;
+}
+#choosejb-initial, #exploit-status-panel, #payloadsSection, #default-tab-content,
+#about-popup, #settings-popup, #theme-popup, #choose-fanThreshold {
+    background-color: #103573 !important;
+    border: 1px solid rgba(110, 180, 255, 0.35) !important;
+}
+.zinzana-contact-bar {
+    width: 100%;
+    max-width: 780px;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between !important;
+    gap: 12px;
+    margin-top: 16px;
+    margin-bottom: 36px;
+    padding: 12px 20px;
+    border-radius: 14px;
+    background-color: #133f87 !important;
+    border: 1px solid #5ea8ff !important;
+    box-shadow: 0 6px 20px rgba(3, 12, 32, 0.5) !important;
+    position: relative;
+    z-index: 30;
+    direction: ltr;
+}
+.zinzana-contact-box {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff !important;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.zinzana-tag-phone {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+}
+.zinzana-tag-wa {
+    background-color: #059669 !important;
+    color: #ffffff !important;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+}
+</style>
 </head>
 
 <body class="bg-gray-900 text-white">
@@ -173,21 +174,24 @@
                     </label>
                 </div>
             </div>
-
-
-            <!-- Phone & WhatsApp Contact Strip (Right: Phone, Left: WhatsApp) -->
-            <div id="zinzana-contact-bar" class="zinzana-contact-bar" aria-label="Contact Numbers">
-                <div class="zinzana-contact-item" id="whatsapp-number-box">
-                    <span class="zinzana-contact-badge zinzana-wa-badge">WhatsApp</span>
-                    <span>01112687574</span>
-                </div>
                 <div class="zinzana-contact-item" id="phone-number-box">
                     <span>01222496022</span>
                     <span class="zinzana-contact-badge">Phone</span>
                 </div>
             </div>
 
-            <!-- Scroll Down Icon -->
+            <div id="zinzana-contact-bar" class="zinzana-contact-bar">
+    <div id="whatsapp-box" class="zinzana-contact-box">
+        <span class="zinzana-tag-wa">WhatsApp</span>
+        <span>01112687574</span>
+    </div>
+    <div id="phone-box" class="zinzana-contact-box">
+        <span>01222496022</span>
+        <span class="zinzana-tag-phone">Phone</span>
+    </div>
+</div>
+
+<!-- Scroll Down Icon -->
             <button id="scrollDown" class="absolute bottom-10 cursor-pointer" title="Zinzana-Store" onclick="ui.exploitScreen.scrollIntoView({block: &#39;end&#39;});">
                 <svg xmlns="http://www.w3.org/2000/svg" width="30" fill="currentColor" viewBox="0 0 512 512">
                     <polyline points="112 184 256 328 400 184"></polyline>
